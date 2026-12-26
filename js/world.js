@@ -69,7 +69,26 @@ export const SCENES = {
       { id: "teppich",     x: 58,   y: 82,  art: "der", word: "Teppich",        ru: "ковёр", pl: "die Teppiche" }
     ]
   },
-  flohmarkt:{ title: "Flohmarkt", ph: ["#fff1c9", "#b9d98a"], spots: [] },
+  flohmarkt: {
+    title: "Flohmarkt", ph: ["#fff1c9", "#b9d98a"],
+    spots: [
+      { id: "grammophon",  x: 8.3,  y: 37,  art: "das", word: "Grammophon",   ru: "граммофон", pl: "die Grammophone" },
+      { id: "schallplatte",x: 13.3, y: 64,  art: "die", word: "Schallplatte", ru: "грампластинка", pl: "die Schallplatten" },
+      { id: "koffer",      x: 21.7, y: 88,  art: "der", word: "Koffer",       ru: "чемодан", pl: "die Koffer" },
+      { id: "bank",        x: 24.6, y: 49,  art: "die", word: "Bank",         ru: "скамейка", pl: "die Bänke" },
+      { id: "laterne",     x: 28.7, y: 12,  art: "die", word: "Laterne",      ru: "фонарь", pl: "die Laternen" },
+      { id: "spiegel",     x: 49.7, y: 39,  art: "der", word: "Spiegel",      ru: "зеркало", pl: "die Spiegel" },
+      { id: "hocker",      x: 43,   y: 80,  art: "der", word: "Hocker",       ru: "табурет", pl: "die Hocker" },
+      { id: "korb",        x: 55.4, y: 81,  art: "der", word: "Korb",         ru: "корзина", pl: "die Körbe" },
+      { id: "wecker",      x: 59,   y: 55,  art: "der", word: "Wecker",       ru: "будильник", pl: "die Wecker" },
+      { id: "fernsehturm", x: 71.2, y: 15,  art: "der", word: "Fernsehturm",  ru: "телебашня", pl: "die Fernsehtürme" },
+      { id: "hase",        x: 69.6, y: 48,  art: "der", word: "Hase",         ru: "заяц", pl: "die Hasen" },
+      { id: "buch",        x: 71,   y: 65,  art: "das", word: "Buch",         ru: "книга", pl: "die Bücher" },
+      { id: "lampe",       x: 88.7, y: 30,  art: "die", word: "Tischlampe",   ru: "настольная лампа", pl: "die Tischlampen" },
+      { id: "programm",    x: 87.5, y: 61,  art: "das", word: "Programmheft", ru: "театральная программка", pl: "die Programmhefte" },
+      { id: "maske",       x: 96,   y: 67,  art: "die", word: "Maske",        ru: "маска", pl: "die Masken" }
+    ]
+  },
   theater:  { title: "Theater am Kanal", ph: ["#4a1a22", "#9c3b3b"], spots: [] },
   museum:   { title: "Museum", ph: ["#e9e9ef", "#b7bccb"], spots: [] },
   heim:     { title: "Seniorenresidenz", ph: ["#e6f4e2", "#a9cf9e"], spots: [] }

@@ -256,3 +256,9 @@ button{font:inherit;cursor:pointer}
 .pg-row b{color:#ffcf73;font-family:var(--round)}.pg-row i{opacity:.7;font-size:.85rem}.pg-row em{font-style:normal;text-align:right;opacity:.8;font-size:.85rem;font-family:var(--round)}
 .pg-foot{text-align:center;font-size:.8rem;margin-top:8px;opacity:.8}
 .char.pos-left .char-img{transform:scaleX(-1)} /* портреты смотрят влево — слева отражаем, чтобы смотрели в центр */
+/* записка карандашом */
+.doc-note .doc-b{background:#f7f1e1;color:#2a2622;width:min(440px,86vw);padding:16px 20px;box-shadow:0 8px 20px rgba(0,0,0,.3);transform:rotate(1deg);background-image:repeating-linear-gradient(transparent 0 27px,#e3d8bf 27px 28px)}
+.doc.doc-note{transform:none}
+.nt-print{font:800 .72rem var(--round);letter-spacing:.12em;color:#8a6a48;border-bottom:1px solid #c9b48c;padding-bottom:6px;margin-bottom:8px;text-align:center}
+.nt-hand{font-family:"Bradley Hand","Segoe Script","Comic Sans MS",cursive;font-size:1.25rem;line-height:28px;color:#3c3a44}
+.nt-sign{display:block;text-align:right}

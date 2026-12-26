@@ -94,6 +94,15 @@ export const G = {
     <table><tr><th>хорошо</th><th>так себе / плохо</th></tr>
     <tr><td>spannend (захватывающий), lustig, schön, interessant, toll</td><td>langweilig (скучный), traurig, komisch (странный), zu lang</td></tr></table>
     <p>Местоимение после <i>finden</i> стоит в Akkusativ: der Film → <b>ihn</b>, die Geschichte → <b>sie</b>, das Buch → <b>es</b>.</p>`},
+  komp:{t:"Komparativ: billiger, älter, besser", b:`
+    <p>Сравнительная степень образуется окончанием <b>-er</b>, а сравнение строится через <b>als</b>: <i>Das Buch ist billiger <b>als</b> die Lampe.</i></p>
+    <table><tr><th>обычная</th><th>сравнительная</th></tr>
+    <tr><td>billig, klein, schön</td><td>billig<b>er</b>, klein<b>er</b>, schön<b>er</b></td></tr>
+    <tr><td>alt, groß, jung, warm</td><td><b>ä</b>lter, gr<b>ö</b>ßer, j<b>ü</b>nger, w<b>ä</b>rmer (умлаут!)</td></tr>
+    <tr><td>teuer, dunkel</td><td>teu<b>rer</b>, dunk<b>ler</b> (e выпадает)</td></tr>
+    <tr><td>gut, viel, gern</td><td><b>besser, mehr, lieber</b></td></tr></table>
+    <p class="warn">Не «mehr billig»: в немецком сравнение образуют окончанием, а не словом «больше».</p>
+    <p><b>zu</b> + прилагательное = «слишком»: Das ist mir <b>zu teuer</b>.</p>`},
   dativ:{t:"Dativ: кому? где?", b:`
     <table><tr><th></th><th><span class="art der">m</span></th><th><span class="art die">f</span></th><th><span class="art das">n</span></th><th><span class="art pl">Pl</span></th></tr>
     <tr><td>Dativ</td><td>dem / einem</td><td><b>der</b> / einer</td><td>dem / einem</td><td>den …<b>n</b></td></tr></table>
@@ -157,6 +166,8 @@ export const REVIEW = {
     ex:[["Er war müde und ging nach Hause.","Он устал и пошёл домой."],["Sie wollte kommen, aber sie konnte nicht.","Она хотела прийти, но не смогла."]]},
   meinung:{b:`<b>gefallen</b> = нравиться: кому — Dativ. Der Film hat <b>mir</b> gefallen.<br><b>finden</b> = считать: Ich fand <b>ihn</b> (den Film) spannend / langweilig.`,
     ex:[["Das Konzert hat mir sehr gefallen.","Концерт мне очень понравился."],["Wie fandest du das Buch? – Ich fand es lustig.","Как тебе книга? — По-моему, смешная."]]},
+  komp:{b:`Сравнительная степень образуется окончанием <b>-er</b>: billig → billig<b>er</b>, klein → klein<b>er</b>. У коротких слов часто появляется умлаут: alt → <b>ä</b>lter, groß → gr<b>ö</b>ßer.<br>Исключения: gut → <b>besser</b>, viel → <b>mehr</b>, gern → <b>lieber</b>. Сравнение — через <b>als</b>.`,
+    ex:[["Der Koffer ist älter als die Lampe.","Чемодан старше лампы."],["Tee trinke ich lieber als Kaffee.","Чай я пью охотнее, чем кофе."]]},
   akk:{b:`<b>Akkusativ</b> отвечает на вопрос «кого? что?». Он нужен после <i>haben, nehmen, brauchen, möchten, hätte gern</i>.<br>Меняется <b>только мужской род</b>: der → den, ein → einen. Женский и средний остаются как есть.`,
     ex:[["Ich habe einen Hund. (der Hund)","У меня есть собака."],["Ich nehme eine Cola und ein Wasser.","Я возьму колу и воду."]]},
   modal:{b:`Модальные глаголы (<b>können</b> — мочь, <b>müssen</b> — быть должным, <b>dürfen</b> — иметь право) стоят на 2-м месте, а основной глагол уходит <b>в конец в инфинитиве</b>.<br>В вопросе модальный глагол идёт первым.`,

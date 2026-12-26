@@ -1,13 +1,14 @@
 import k1 from "./ch1.js";
 import k2 from "./ch2.js";
 import k3 from "./ch3.js";
+import k4 from "./ch4.js";
 
 /* Главы. Без steps — ещё не написаны (показываются как «скоро»). */
 export const CHAPTERS = [
   k1,
   k2,
   k3,
-  { id: "k4", title: "Auf dem Flohmarkt", place: "Flohmarkt", topic: "Preise, Handeln, Komparativ" },
+  k4,
   { id: "k5", title: "Im Theater am Kanal", place: "Theater", topic: "Kasse, Garderobe, Vergangenheit erzählen" },
   { id: "k6", title: "Im Museum", place: "Museum", topic: "Hörverstehen, Zeitangaben" },
   { id: "k7", title: "Ein Anruf und ein Besuch", place: "Seniorenresidenz", topic: "Telefonieren, weil/dass" },
