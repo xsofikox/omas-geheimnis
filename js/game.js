@@ -99,9 +99,21 @@ function renderChars(speaking) {
     d.dataset.who = who;
     const img = new Image(); img.alt = CHARS[who].name; img.className = "char-img";
     loadImg(img, `img/char/${who}_${st.emo || "neutral"}`, () => { d.innerHTML = charSvg(who, st.emo); });
-    d.append(img); box.append(d);
+    d.append(img); box.append(d); charObserver.observe(d);
+  });
+  setTimeout(updateSpotVisibility, 60);
+}
+/* Точки за персонажем прячем (видимая часть картинки — середина по ширине). */
+function updateSpotVisibility() {
+  const rects = $$(".char").map(c => { const r = c.getBoundingClientRect(), dx = r.width * .16; return { l: r.left + dx, r: r.right - dx, t: r.top + r.height * .04, b: r.bottom }; });
+  $$(".spot").forEach(sp => {
+    const r = sp.getBoundingClientRect(), x = r.left + r.width / 2, y = r.top + r.height / 2;
+    sp.classList.toggle("covered", rects.some(c => x > c.l && x < c.r && y > c.t && y < c.b));
   });
 }
+window.addEventListener("resize", () => run && updateSpotVisibility());
+const charObserver = new ResizeObserver(() => updateSpotVisibility());
+setInterval(() => { if (run && $("#sGame").classList.contains("on")) updateSpotVisibility(); }, 500); // подстраховка
 function renderSpots() {
   const box = $("#spots"); box.innerHTML = "";
   const sc = SCENES[run.bg]; if (!sc) return;
@@ -111,6 +123,7 @@ function renderSpots() {
     b.onclick = e => { e.stopPropagation(); spotClick(sp, b); };
     box.append(b);
   });
+  setTimeout(updateSpotVisibility, 60);
 }
 function addWord(sp) { if (!S.words.some(w => w.word === sp.word)) { S.words.push({ art: sp.art, word: sp.word, ru: sp.ru, pl: sp.pl }); save(); } }
 function wordPop(sp, extraHtml) {
@@ -205,6 +218,7 @@ function renderStep() {
   else if (st.t === "open") renderOpen(st, P);
   else if (st.t === "read") renderRead(st, P);
   else if (st.t === "find") renderFind(st, P);
+  else if (st.t === "form") renderForm(st, P);
   else if (st.t === "clue") {
     const id = ch.id + "-" + run.idx;
     if (!S.clues.some(x => x.id === id)) { S.clues.push({ id, ch: run.ch, title: st.title, text: st.text, ru: st.ru }); save(); }
@@ -228,7 +242,7 @@ function renderReview(st) {
 
 /* ---------- выбор ---------- */
 function renderChoice(st, P) {
-  P.append(ctxBlock(), h("div", "prompt", "Was antwortest du?"));
+  P.append(ctxBlock(), st.prompt ? withInfo("prompt", esc(st.prompt), st.promptRu) : h("div", "prompt", "Was antwortest du?"));
   if (!run.st.order) run.st.order = shuffle(st.opts.map((_, i) => i));
   const box = h("div", "opts"), fbw = h("div"), act = h("div");
   run.st.order.forEach((oi, n) => {
@@ -415,6 +429,40 @@ function renderRead(st, P) {
   P.append(opts, fbw, act);
 }
 
+/* ---------- анкета: выбрать значения по услышанному ---------- */
+function renderForm(st, P) {
+  P.append(ctxBlock(), withInfo("prompt", "📝 " + esc(st.de), st.ru));
+  if (!run.st.vals) run.st.vals = {};
+  const ov = h("div", "doc-overlay");
+  const form = h("div", "form-card", `<div class="form-t">${esc(st.title)}</div>`);
+  const sels = st.fields.map(f => {
+    const row = h("label", "form-row", `<span class="form-l">${esc(f.label)}</span>`);
+    const sel = h("select", "form-s"); sel.innerHTML = `<option value="">– bitte wählen –</option>` + shuffle(f.opts).map(o => `<option>${esc(o)}</option>`).join("");
+    if (run.st.vals[f.label]) sel.value = run.st.vals[f.label];
+    sel.onchange = () => { run.st.vals[f.label] = sel.value; sel.classList.remove("bad", "ok"); };
+    row.append(sel); form.append(row); return { f, sel };
+  });
+  ov.append(form); $("#scene").append(ov);
+  const fbw = h("div"), act = h("div");
+  const check = () => {
+    let wrong = 0;
+    sels.forEach(({ f, sel }) => { const ok = sel.value === f.answer; sel.classList.toggle("ok", ok); sel.classList.toggle("bad", !ok); if (!ok) wrong++; });
+    fbw.innerHTML = "";
+    if (!wrong) {
+      sels.forEach(({ sel }) => sel.disabled = true);
+      fbw.append(h("div", "fb ok", "<b>Alles richtig!</b>"));
+      act.innerHTML = ""; act.append(actions(nextBtn())); $("#nextBtn").focus({ preventScroll: true });
+    } else {
+      run.mistakes++; run.st.tries = (run.st.tries || 0) + 1;
+      const f = h("div", "fb bad", `${wrong === 1 ? "Ein Feld ist" : wrong + " Felder sind"} noch falsch. ` + (st.fb || "Послушай ещё раз (▶ вверху)."));
+      const gl = gLink(st.g); if (gl) f.append(h("br"), gl); fbw.append(f);
+      if (run.st.tries >= 2) { act.innerHTML = ""; act.append(actions(bt("act sec", "Lösung zeigen", () => { sels.forEach(({ f, sel }) => sel.value = f.answer); check(); }), bt("act", "Prüfen", check))); }
+    }
+  };
+  act.append(actions(bt("act", "Prüfen", check)));
+  P.append(fbw, act);
+}
+
 /* ---------- найти предмет в сцене ---------- */
 function renderFind(st, P) {
   P.append(withInfo("prompt", "🔎 " + esc(st.de), st.ru));
@@ -498,4 +546,4 @@ document.addEventListener("keydown", e => {
   const img = new Image(); img.onload = () => { $("#titleBg").style.backgroundImage = `url(${img.src})`; }; loadImg(img, "img/bg/kitchen", () => {});
   $("#playBtn").textContent = Object.keys(S.done).length ? "Weiterspielen" : "Spiel starten";
 })();
-window.__game = { CHAPTERS, get run() { return run; }, startCh, S: () => S };
+window.__game = { CHAPTERS, get run() { return run; }, startCh, renderChars, updateSpotVisibility, S: () => S }; // для тестов

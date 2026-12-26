@@ -37,8 +37,38 @@ export const SCENES = {
       { id: "stuhl",        x: 47,   y: 88,  art: "der", word: "Stuhl",       ru: "стул", pl: "die Stühle" }
     ]
   },
-  library:  { title: "Stadtbibliothek", ph: ["#d9ecff", "#a9c8ea"], spots: [] },
-  kino:     { title: "Kino Sonnenstern", ph: ["#3b2348", "#7a3b5c"], spots: [] },
+  library: {
+    title: "Stadtbibliothek", ph: ["#d9ecff", "#a9c8ea"],
+    spots: [
+      { id: "theke",        x: 20.8, y: 76,  art: "die", word: "Theke",        ru: "стойка", pl: "die Theken" },
+      { id: "computer",     x: 17,   y: 55,  art: "der", word: "Computer",     ru: "компьютер", pl: "die Computer" },
+      { id: "klingel",      x: 11.4, y: 69,  art: "die", word: "Klingel",      ru: "звонок", pl: "die Klingeln" },
+      { id: "leselampe",    x: 25.5, y: 53,  art: "die", word: "Leselampe",    ru: "лампа для чтения", pl: "die Leselampen" },
+      { id: "leiter",       x: 54.6, y: 40,  art: "die", word: "Leiter",       ru: "лестница-стремянка", pl: "die Leitern" },
+      { id: "globus",       x: 66,   y: 42,  art: "der", word: "Globus",       ru: "глобус", pl: "die Globen" },
+      { id: "karteikasten", x: 77,   y: 44,  art: "der", word: "Karteikasten", ru: "картотека", pl: "die Karteikästen" },
+      { id: "lesegeraet",   x: 88.5, y: 41,  art: "das", word: "Lesegerät",    ru: "аппарат для чтения (микрофильмов)", pl: "die Lesegeräte" },
+      { id: "bild",         x: 78,   y: 29,  art: "das", word: "Bild",         ru: "картина", pl: "die Bilder" },
+      { id: "sessel",       x: 82,   y: 76,  art: "der", word: "Sessel",       ru: "кресло", pl: "die Sessel" },
+      { id: "tasse",        x: 91.7, y: 82,  art: "die", word: "Tasse",        ru: "чашка", pl: "die Tassen" }
+    ]
+  },
+  kino: {
+    title: "Kino Sonnenstern", ph: ["#3b2348", "#7a3b5c"],
+    spots: [
+      { id: "popcorn",     x: 24,   y: 50,  art: "die", word: "Popcornmaschine", ru: "аппарат для попкорна", pl: "die Popcornmaschinen" },
+      { id: "kasse",       x: 72,   y: 46,  art: "die", word: "Kasse",          ru: "касса", pl: "die Kassen" },
+      { id: "projektor",   x: 58,   y: 41,  art: "der", word: "Projektor",      ru: "проектор", pl: "die Projektoren" },
+      { id: "plakat",      x: 25,   y: 23,  art: "das", word: "Plakat",         ru: "плакат, афиша", pl: "die Plakate" },
+      { id: "tor",         x: 73.5, y: 18,  art: "das", word: "Brandenburger Tor", ru: "Бранденбургские ворота", pl: "—" },
+      { id: "saal",        x: 42.5, y: 47,  art: "der", word: "Saal",           ru: "(кино)зал", pl: "die Säle" },
+      { id: "sofa",        x: 10,   y: 72,  art: "das", word: "Sofa",           ru: "диван", pl: "die Sofas" },
+      { id: "kronleuchter",x: 46.7, y: 8,   art: "der", word: "Kronleuchter",   ru: "люстра", pl: "die Kronleuchter" },
+      { id: "regenschirm", x: 96,   y: 66,  art: "der", word: "Regenschirm",    ru: "зонт", pl: "die Regenschirme" },
+      { id: "flyer",       x: 84.6, y: 63,  art: "der", word: "Flyer",          ru: "флаер, листовка", pl: "die Flyer" },
+      { id: "teppich",     x: 58,   y: 82,  art: "der", word: "Teppich",        ru: "ковёр", pl: "die Teppiche" }
+    ]
+  },
   flohmarkt:{ title: "Flohmarkt", ph: ["#fff1c9", "#b9d98a"], spots: [] },
   theater:  { title: "Theater am Kanal", ph: ["#4a1a22", "#9c3b3b"], spots: [] },
   museum:   { title: "Museum", ph: ["#e9e9ef", "#b7bccb"], spots: [] },

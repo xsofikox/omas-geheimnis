@@ -28,7 +28,7 @@ export function evaluate(alts, step) {
   let best = { score: 0, alt: alts[0] || "", target: answers[0] || "" };
   for (const alt of alts) {
     const n = " " + norm(alt) + " ";
-    for (const w of step.wrong || []) if (n.includes(" " + norm(w.has) + " ") || n.includes(norm(w.has))) {
+    for (const w of step.wrong || []) if (n.includes(" " + norm(w.has) + " ")) {
       return { ok: false, alt, target: answers[0], wrongFb: w.fb, g: w.g };
     }
     for (const t of answers) {

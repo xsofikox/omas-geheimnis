@@ -63,6 +63,37 @@ export const G = {
     <p>После seit нужен Dativ: seit <b>einem</b> Monat, seit <b>einer</b> Woche, seit zwei Jahre<b>n</b> (во множественном числе Dativ добавляет -n).</p>
     <p><b>vor</b> + Dativ = «… назад», то есть событие уже закончилось. Глагол стоит в прошедшем времени: Sie ist <b>vor</b> einem Monat umgezogen. (Она переехала месяц назад.)</p>
     <p class="warn">Частые ошибки: «Ich habe seit zwei Wochen hier gewohnt» (с seit нужен Präsens); «seit einen Monat» (нужен Dativ: einem).</p>`},
+  datum:{t:"Даты, годы, порядковые числа", b:`
+    <p><b>Годы</b> до 2000 читаются «сотнями»: 1961 = <b>neunzehnhunderteinundsechzig</b>, 1993 = neunzehnhundertdreiundneunzig. Годы после 2000 читаются как обычное число: 2026 = zweitausendsechsundzwanzig.</p>
+    <p>Говорят <b>«1961»</b> или <b>«im Jahr 1961»</b>, но не «in 1961» (это калька с английского).</p>
+    <p><b>Даты</b> — порядковые числа. Точка после цифры означает «-й»: 12. = zwölfte.</p>
+    <table><tr><th>число</th><th>der … (какое?)</th><th>am … (когда?)</th></tr>
+    <tr><td>1.</td><td>der erst<b>e</b></td><td>am erst<b>en</b></td></tr>
+    <tr><td>3.</td><td>der dritt<b>e</b></td><td>am dritt<b>en</b></td></tr>
+    <tr><td>7.</td><td>der sieb<b>te</b></td><td>am sieb<b>ten</b></td></tr>
+    <tr><td>12.</td><td>der zwölf<b>te</b></td><td>am zwölf<b>ten</b></td></tr>
+    <tr><td>20.+</td><td>der zwanzig<b>ste</b></td><td>am zwanzig<b>sten</b></td></tr></table>
+    <div class="ex">Heute ist <b>der zwölfte</b> August. · Ich bin <b>am dritten</b> Mai geboren.</div>
+    <p>До 19 добавляется <b>-te/-ten</b>, с 20 и больше — <b>-ste/-sten</b>. Исключения: erste, dritte, siebte, achte.</p>`},
+  praet:{t:"Präteritum: war, hatte, kam (понимать в рассказах)", b:`
+    <p>В разговоре о прошлом обычно говорят <b>Perfekt</b>. Но в рассказах, книгах и газетах часто встречается <b>Präteritum</b>. Самые частые формы стоит узнавать на слух:</p>
+    <table><tr><th>инфинитив</th><th>ich / er, sie</th><th>wir / sie, Sie</th></tr>
+    <tr><td>sein</td><td><b>war</b></td><td>waren</td></tr>
+    <tr><td>haben</td><td><b>hatte</b></td><td>hatten</td></tr>
+    <tr><td>kommen</td><td><b>kam</b></td><td>kamen</td></tr>
+    <tr><td>gehen</td><td><b>ging</b></td><td>gingen</td></tr>
+    <tr><td>wollen</td><td><b>wollte</b></td><td>wollten</td></tr>
+    <tr><td>können</td><td><b>konnte</b></td><td>konnten</td></tr>
+    <tr><td>wissen</td><td><b>wusste</b></td><td>wussten</td></tr></table>
+    <div class="ex">Sie <b>kam</b> nicht. = Sie ist nicht gekommen. (Она не пришла.)</div>
+    <p><b>war</b> и <b>hatte</b> даже в разговоре обычно говорят в Präteritum: «Ich <b>war</b> gestern im Kino» звучит естественнее, чем «ich bin gewesen».</p>`},
+  meinung:{t:"Мнение: gefallen, finden", b:`
+    <p><b>gefallen</b> = «нравиться»: что нравится — подлежащее, кому — Dativ.</p>
+    <div class="ex">Der Film hat <b>mir</b> gut gefallen. · Hat <b>dir</b> der Film gefallen?</div>
+    <p><b>finden</b> = «считать, находить»: <i>Wie fandest du den Film?</i> — <i>Ich fand ihn spannend.</i></p>
+    <table><tr><th>хорошо</th><th>так себе / плохо</th></tr>
+    <tr><td>spannend (захватывающий), lustig, schön, interessant, toll</td><td>langweilig (скучный), traurig, komisch (странный), zu lang</td></tr></table>
+    <p>Местоимение после <i>finden</i> стоит в Akkusativ: der Film → <b>ihn</b>, die Geschichte → <b>sie</b>, das Buch → <b>es</b>.</p>`},
   dativ:{t:"Dativ: кому? где?", b:`
     <table><tr><th></th><th><span class="art der">m</span></th><th><span class="art die">f</span></th><th><span class="art das">n</span></th><th><span class="art pl">Pl</span></th></tr>
     <tr><td>Dativ</td><td>dem / einem</td><td><b>der</b> / einer</td><td>dem / einem</td><td>den …<b>n</b></td></tr></table>
@@ -120,6 +151,12 @@ export const REVIEW = {
     ex:[["Ich lerne erst seit einem Monat Deutsch.","Я учу немецкий всего месяц."],["Er arbeitet schon seit zehn Jahren hier.","Он работает здесь уже десять лет."]]},
   praep:{b:`Некоторые предлоги всегда требуют определённого падежа:<br><b>für</b> + Akkusativ (für ihn, für sie); <b>mit, bei, zu, von</b> + Dativ.<br>Слияния: zu + dem = <b>zum</b>, zu + der = <b>zur</b>.`,
     ex:[["Ich gehe zum Arzt. (der Arzt)","Я иду к врачу."],["Das Geschenk ist für ihn.","Подарок для него."]]},
+  datum:{b:`Год до 2000 читается «сотнями»: 1985 = <b>neunzehnhundertfünfundachtzig</b>. Говорят «1985» или «im Jahr 1985», без «in».<br>Дата — порядковое число: <b>am</b> + …<b>ten</b> (am zweiten Juni), с 20 — …<b>sten</b>.`,
+    ex:[["Mein Opa ist 1948 geboren.","Мой дедушка родился в 1948 году."],["Das Konzert ist am zweiten Juni.","Концерт второго июня."]]},
+  praet:{b:`В рассказах о прошлом часто звучит <b>Präteritum</b>: <b>war</b> (был), <b>hatte</b> (имел), <b>kam</b> (пришёл), <b>ging</b> (пошёл), <b>wollte</b> (хотел).<br>Сам говори в Perfekt, но эти формы надо узнавать на слух.`,
+    ex:[["Er war müde und ging nach Hause.","Он устал и пошёл домой."],["Sie wollte kommen, aber sie konnte nicht.","Она хотела прийти, но не смогла."]]},
+  meinung:{b:`<b>gefallen</b> = нравиться: кому — Dativ. Der Film hat <b>mir</b> gefallen.<br><b>finden</b> = считать: Ich fand <b>ihn</b> (den Film) spannend / langweilig.`,
+    ex:[["Das Konzert hat mir sehr gefallen.","Концерт мне очень понравился."],["Wie fandest du das Buch? – Ich fand es lustig.","Как тебе книга? — По-моему, смешная."]]},
   akk:{b:`<b>Akkusativ</b> отвечает на вопрос «кого? что?». Он нужен после <i>haben, nehmen, brauchen, möchten, hätte gern</i>.<br>Меняется <b>только мужской род</b>: der → den, ein → einen. Женский и средний остаются как есть.`,
     ex:[["Ich habe einen Hund. (der Hund)","У меня есть собака."],["Ich nehme eine Cola und ein Wasser.","Я возьму колу и воду."]]},
   modal:{b:`Модальные глаголы (<b>können</b> — мочь, <b>müssen</b> — быть должным, <b>dürfen</b> — иметь право) стоят на 2-м месте, а основной глагол уходит <b>в конец в инфинитиве</b>.<br>В вопросе модальный глагол идёт первым.`,

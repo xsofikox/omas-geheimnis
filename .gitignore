@@ -7,3 +7,4 @@ tools/_*.html
 # PNG-оригиналы картинок: в репозиторий идут только сжатые .webp (tools/convert_images.sh)
 img/**/*.png
 tools/lines.json
+__pycache__/
