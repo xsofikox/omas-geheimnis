@@ -11,7 +11,8 @@ export const CHARS = {
   brenner: { name: "Herr Brenner",color: "#c48a1b", formal: true,  hair: "#3a2a20", skin: "#c99167" },
   dieter:  { name: "Dieter",      color: "#5c8a3a", formal: false, hair: "#9a6b3a", skin: "#efc39d" },
   guide:   { name: "Audioguide",  color: "#555c6b", voiceOnly: true },
-  wolf:    { name: "Herr Wolf (Kasse)", color: "#8a6d3b", formal: true, voiceOnly: true }
+  wolf:    { name: "Herr Wolf (Kasse)", color: "#8a6d3b", formal: true, voiceOnly: true },
+  karltel: { name: "Karl (am Telefon)", color: "#4f7cac", formal: true, voiceOnly: true }
 };
 
 export const REACT = {
@@ -105,6 +106,52 @@ export const SCENES = {
       { id: "pflanze",     x: 3.5,  y: 70,  art: "die", word: "Pflanze",       ru: "растение", pl: "die Pflanzen" }
     ]
   },
-  museum:   { title: "Museum", ph: ["#e9e9ef", "#b7bccb"], spots: [] },
-  heim:     { title: "Seniorenresidenz", ph: ["#e6f4e2", "#a9cf9e"], spots: [] }
+  museum: {
+    title: "Museum", ph: ["#e9e9ef", "#b7bccb"],
+    spots: [
+      { id: "tor",       x: 12.5, y: 24,  art: "das", word: "Brandenburger Tor", ru: "Бранденбургские ворота", pl: "—" },
+      { id: "telefon",   x: 7.5,  y: 67,  art: "das", word: "Telefon",     ru: "телефон", pl: "die Telefone" },
+      { id: "kamera",    x: 14.8, y: 67,  art: "die", word: "Kamera",      ru: "фотоаппарат", pl: "die Kameras" },
+      { id: "schal",     x: 5.8,  y: 77,  art: "der", word: "Schal",       ru: "шарф", pl: "die Schals" },
+      { id: "koffer",    x: 17,   y: 59,  art: "der", word: "Koffer",      ru: "чемодан", pl: "die Koffer" },
+      { id: "radio",     x: 39,   y: 49,  art: "das", word: "Radio",       ru: "радио(приёмник)", pl: "die Radios" },
+      { id: "jacke",     x: 35.4, y: 44,  art: "die", word: "Jacke",       ru: "куртка", pl: "die Jacken" },
+      { id: "wachturm",  x: 41.7, y: 31,  art: "der", word: "Wachturm",    ru: "сторожевая вышка", pl: "die Wachtürme" },
+      { id: "foto",      x: 52.5, y: 32,  art: "das", word: "Foto",        ru: "фотография", pl: "die Fotos" },
+      { id: "mauer",     x: 75,   y: 38,  art: "die", word: "Mauer",       ru: "стена", pl: "die Mauern" },
+      { id: "tagebuch",  x: 91.7, y: 71,  art: "das", word: "Tagebuch",    ru: "дневник", pl: "die Tagebücher" },
+      { id: "bank",      x: 81.7, y: 87,  art: "die", word: "Bank",        ru: "скамейка", pl: "die Bänke" }
+    ]
+  },
+  heim: {
+    title: "Haus Lindenhof", ph: ["#e6f4e2", "#a9cf9e"],
+    spots: [
+      { id: "regal",      x: 11.7, y: 31,  art: "das", word: "Bücherregal",   ru: "книжный шкаф", pl: "die Bücherregale" },
+      { id: "hund",       x: 20.4, y: 19,  art: "der", word: "Hund",          ru: "собака", pl: "die Hunde" },
+      { id: "wecker",     x: 9,    y: 48,  art: "der", word: "Wecker",        ru: "будильник", pl: "die Wecker" },
+      { id: "foto",       x: 47,   y: 12,  art: "das", word: "Foto",          ru: "фотография", pl: "die Fotos" },
+      { id: "plattenspieler", x: 30.8, y: 49, art: "der", word: "Plattenspieler", ru: "проигрыватель", pl: "die Plattenspieler" },
+      { id: "stehlampe",  x: 57.5, y: 27,  art: "die", word: "Stehlampe",     ru: "торшер", pl: "die Stehlampen" },
+      { id: "sessel",     x: 57.5, y: 66,  art: "der", word: "Sessel",        ru: "кресло", pl: "die Sessel" },
+      { id: "kissen",     x: 56.7, y: 57,  art: "das", word: "Kissen",        ru: "подушка", pl: "die Kissen" },
+      { id: "keks",       x: 78,   y: 62,  art: "der", word: "Keks",          ru: "печенье", pl: "die Kekse" },
+      { id: "giesskanne", x: 84.6, y: 43,  art: "die", word: "Gießkanne",     ru: "лейка", pl: "die Gießkannen" },
+      { id: "wolle",      x: 90.4, y: 78,  art: "die", word: "Wolle",         ru: "шерсть, пряжа", pl: "—" },
+      { id: "stock",      x: 97,   y: 70,  art: "der", word: "Spazierstock",  ru: "трость", pl: "die Spazierstöcke" },
+      { id: "bett",       x: 12.5, y: 85,  art: "das", word: "Bett",          ru: "кровать", pl: "die Betten" }
+    ]
+  },
+  saal: {
+    title: "Im Saal", ph: ["#5a1a22", "#b33b3b"],
+    spots: [
+      { id: "vorhang",     x: 50,   y: 44,  art: "der", word: "Vorhang",      ru: "занавес", pl: "die Vorhänge" },
+      { id: "buehne",      x: 50,   y: 63,  art: "die", word: "Bühne",        ru: "сцена", pl: "die Bühnen" },
+      { id: "kronleuchter",x: 50,   y: 6,   art: "der", word: "Kronleuchter", ru: "люстра", pl: "die Kronleuchter" },
+      { id: "baer",        x: 50,   y: 19,  art: "der", word: "Bär",          ru: "медведь (символ Берлина)", pl: "die Bären" },
+      { id: "balkon",      x: 14,   y: 22,  art: "der", word: "Balkon",       ru: "балкон", pl: "die Balkone" },
+      { id: "maske",       x: 29,   y: 23,  art: "die", word: "Maske",        ru: "маска", pl: "die Masken" },
+      { id: "sitz",        x: 25,   y: 80,  art: "der", word: "Sitz",         ru: "сиденье, кресло (в зале)", pl: "die Sitze" },
+      { id: "gang",        x: 50,   y: 88,  art: "der", word: "Gang",         ru: "проход", pl: "die Gänge" }
+    ]
+  }
 };

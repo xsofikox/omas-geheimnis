@@ -116,6 +116,31 @@ export const G = {
     <p>Вежливый вопрос часто начинается с <b>Wissen Sie, …? / Können Sie mir sagen, …?</b> После этого W-слово открывает придаточное, и глагол уходит <b>в конец</b>.</p>
     <div class="ex">Wo <b>wohnt</b> Karl? → Wissen Sie, wo Karl <b>wohnt</b>?<br>Wann <b>beginnt</b> der Film? → Können Sie mir sagen, wann der Film <b>beginnt</b>?</div>
     <p>Вопрос «да/нет» становится придаточным с <b>ob</b> («ли»): <i>Wissen Sie, <b>ob</b> Frau Schulz heute <b>arbeitet</b>?</i></p>`},
+  trennbar:{t:"Отделяемые приставки: anrufen, mitbringen", b:`
+    <p>У многих глаголов есть приставка (an-, ab-, auf-, aus-, ein-, mit-, zurück- …). В обычном предложении она <b>отрывается и уходит в конец</b>.</p>
+    <table><tr><th>как</th><th>пример</th></tr>
+    <tr><td>Präsens</td><td>Ich <b>rufe</b> Karl <b>an</b>.</td></tr>
+    <tr><td>с модальным</td><td>Ich möchte Karl <b>anrufen</b>. (вместе, в конце)</td></tr>
+    <tr><td>Perfekt</td><td>Ich habe Karl <b>angerufen</b>. (ge — внутри)</td></tr>
+    <tr><td>с zu</td><td>Ich habe vergessen, Karl <b>anzurufen</b>.</td></tr>
+    <tr><td>императив</td><td><b>Ruf</b> Karl <b>an</b>! / <b>Rufen</b> Sie Karl <b>an</b>!</td></tr></table>
+    <p>Частые: anrufen, abholen, ausfüllen, einladen, mitbringen, mitkommen, aufstehen, einkaufen, zurückkommen.</p>`},
+  telefon:{t:"Телефонные фразы", b:`
+    <table><tr><th>ситуация</th><th>фраза</th></tr>
+    <tr><td>представиться</td><td><b>Hier spricht …</b> / Hier ist …</td></tr>
+    <tr><td>вежливо начать</td><td><b>Entschuldigen Sie die Störung.</b></td></tr>
+    <tr><td>причина звонка</td><td><b>Ich rufe wegen … an.</b> / Ich rufe an, weil …</td></tr>
+    <tr><td>попросить человека</td><td><b>Kann ich bitte mit … sprechen?</b></td></tr>
+    <tr><td>не расслышала</td><td><b>Können Sie das bitte wiederholen?</b> / Etwas langsamer, bitte.</td></tr>
+    <tr><td>попрощаться</td><td><b>Auf Wiederhören!</b> (не Wiedersehen — вы же не видитесь)</td></tr></table>
+    <p>Немцы часто отвечают на звонок просто фамилией: «<b>Lindner.</b>»</p>`},
+  imperativ:{t:"Императив: просьбы и советы", b:`
+    <table><tr><th>кому</th><th>как</th><th>пример</th></tr>
+    <tr><td>Sie</td><td>инфинитив + Sie</td><td><b>Kommen Sie</b> herein! <b>Genießen Sie</b> den Abend!</td></tr>
+    <tr><td>du</td><td>основа (без -st и du)</td><td><b>Komm</b> herein! <b>Genieß</b> den Abend!</td></tr>
+    <tr><td>ihr</td><td>форма ihr без ihr</td><td><b>Kommt</b> herein!</td></tr></table>
+    <p>Глагол стоит <b>первым</b>. Вежливость добавляют словами <b>bitte, doch, mal</b>: <i>Setzen Sie sich doch!</i></p>
+    <p>Особые случаи: sein → <b>Seien Sie</b> / <b>Sei</b>; nehmen → <b>Nimm</b>; geben → <b>Gib</b>.</p>`},
   dativ:{t:"Dativ: кому? где?", b:`
     <table><tr><th></th><th><span class="art der">m</span></th><th><span class="art die">f</span></th><th><span class="art das">n</span></th><th><span class="art pl">Pl</span></th></tr>
     <tr><td>Dativ</td><td>dem / einem</td><td><b>der</b> / einer</td><td>dem / einem</td><td>den …<b>n</b></td></tr></table>
@@ -185,6 +210,12 @@ export const REVIEW = {
     ex:[["Der Film beginnt um halb neun.","Фильм начинается в 8:30."],["Wir treffen uns um Viertel nach sieben.","Встречаемся в 7:15."]]},
   indirekt:{b:`После <b>Wissen Sie, … / Können Sie mir sagen, …</b> идёт придаточное, и глагол уходит <b>в конец</b>.<br>Wo ist der Bahnhof? → Wissen Sie, wo der Bahnhof <b>ist</b>?`,
     ex:[["Wissen Sie, wann der Bus kommt?","Вы не знаете, когда придёт автобус?"],["Können Sie mir sagen, wo die Toilette ist?","Не подскажете, где туалет?"]]},
+  trennbar:{b:`Приставка (an-, mit-, ab-, ein- …) отрывается и уходит <b>в конец</b>: Ich <b>rufe</b> Karl <b>an</b>.<br>С модальным глаголом — вместе в конце: Ich möchte Karl <b>anrufen</b>. Perfekt: <b>angerufen</b>.`,
+    ex:[["Ich lade dich zum Kaffee ein.","Я приглашаю тебя на кофе."],["Kommst du mit? – Ja, ich komme gern mit.","Пойдёшь с нами? — Да, с удовольствием."]]},
+  telefon:{b:`По телефону: <b>Hier spricht …</b> (говорит …), <b>Entschuldigen Sie die Störung</b> (извините за беспокойство), <b>Ich rufe wegen … an</b> (звоню по поводу …).<br>Прощаются <b>Auf Wiederhören!</b>`,
+    ex:[["Hier spricht Anna. Ich rufe wegen der Wohnung an.","Говорит Анна. Я звоню по поводу квартиры."],["Können Sie das bitte wiederholen?","Не могли бы вы повторить?"]]},
+  imperativ:{b:`Просьба с <b>Sie</b>: глагол первым + Sie: <b>Kommen Sie</b> herein!<br>С <b>du</b>: только основа глагола: <b>Komm</b> herein! (без du и без -st)`,
+    ex:[["Nehmen Sie doch Platz!","Присаживайтесь!"],["Hab keine Angst!","Не бойся!"]]},
   akk:{b:`<b>Akkusativ</b> отвечает на вопрос «кого? что?». Он нужен после <i>haben, nehmen, brauchen, möchten, hätte gern</i>.<br>Меняется <b>только мужской род</b>: der → den, ein → einen. Женский и средний остаются как есть.`,
     ex:[["Ich habe einen Hund. (der Hund)","У меня есть собака."],["Ich nehme eine Cola und ein Wasser.","Я возьму колу и воду."]]},
   modal:{b:`Модальные глаголы (<b>können</b> — мочь, <b>müssen</b> — быть должным, <b>dürfen</b> — иметь право) стоят на 2-м месте, а основной глагол уходит <b>в конец в инфинитиве</b>.<br>В вопросе модальный глагол идёт первым.`,

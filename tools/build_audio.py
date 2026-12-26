@@ -22,6 +22,7 @@ CAST = {
     "dieter":  ("thorsten_emotional-medium", 0, 1.0, 0),
     "guide":   ("thorsten_emotional-medium", 4, 1.1, -1),
     "wolf":    ("pavoque-low", None, 1.0, 1),
+    "karltel": ("pavoque-low", None, 1.2, -1.5, "highpass=f=350,lowpass=f=3200"),  # голос в телефоне
 }
 
 
@@ -73,13 +74,13 @@ def main():
         fresh = os.path.exists(mp3) and (known == text or (known is None and text == ln["text"]))
         if fresh and not force:
             manifest[ln["f"]] = text; continue
-        model, sid, ls, st = CAST[ln["who"]]
+        model, sid, ls, st, *extra = CAST[ln["who"]]
         if model not in models: models[model] = PiperVoice.load(os.path.join(VOICES, f"de_DE-{model}.onnx"))
         tmp = os.path.join(ROOT, "tools", "_tmp.wav")
         with wave.open(tmp, "wb") as wf:
             models[model].synthesize_wav(text, wf, syn_config=SynthesisConfig(speaker_id=sid, length_scale=ls, sentence_silence=0.25))
         with wave.open(tmp) as wf: sr = wf.getframerate()
-        af = "loudnorm=I=-18:TP=-2"
+        af = (extra[0] + "," if extra else "") + "loudnorm=I=-18:TP=-2"
         if st:
             f = 2 ** (st / 12)
             af = f"asetrate={int(sr * f)},aresample={sr},atempo={1 / f:.4f}," + af

@@ -478,10 +478,12 @@ function endCh() {
   S.done[c.id] = Math.max(S.done[c.id] || 0, stars); save();
   const nextReady = CHAPTERS[k + 1] && CHAPTERS[k + 1].steps;
   const box = $("#endBox");
-  box.innerHTML = `<div class="kick">Kapitel ${k + 1} geschafft</div><h2>${esc(c.title)}</h2>
+  box.innerHTML = `<div class="kick">${k === CHAPTERS.length - 1 ? "Fall gelöst" : `Kapitel ${k + 1} geschafft`}</div><h2>${esc(c.title)}</h2>
     <div class="stars">${"★".repeat(stars)}<span class="off">${"★".repeat(3 - stars)}</span></div>
     <div class="meta">${stars === 3 ? "Ohne Fehler! Sehr gut." : stars === 2 ? "Gut gemacht!" : "Geschafft! Wiederhol die Regeln und versuch es noch einmal."} · Fehler: ${m}</div>
-    ${nextReady ? "" : `<p class="soon">Das nächste Kapitel kommt bald …</p>`}
+    ${nextReady ? "" : k === CHAPTERS.length - 1
+      ? `<p class="soon">Ende. Danke fürs Spielen! In deinem Notizbuch sind jetzt ${S.words.length} Wörter und ${S.phrases.length} Sätze – wiederhol sie ab und zu.</p>`
+      : `<p class="soon">Das nächste Kapitel kommt bald …</p>`}
     <div class="chips" id="endChips"></div><div class="actions center" id="endAct"></div>`;
   const chips = $("#endChips"); (c.grammar || []).forEach(g => G[g] && chips.append(bt("chip", G[g].t, () => openModal("gram", g))));
   const a = $("#endAct");
