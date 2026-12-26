@@ -338,7 +338,7 @@ function micWidget({ onText, placeholder }) {
   const box = h("div", "mic-box");
   const status = h("div", "mic-status"), heard = h("div", "mic-heard");
   let rec = null;
-  const micBtn = bt("mic", `<span class="mic-ico"></span><span class="mic-l">Sprechen</span>`, () => {
+  const micBtn = bt("mic", `<span class="mic-ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3" fill="currentColor"/><path d="M5.5 11a6.5 6.5 0 0 0 13 0M12 17.5V21M8.5 21h7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg></span><span class="mic-l">Sprechen</span>`, () => {
     if (rec) { rec.stop(); return; }
     stopAll(); micBtn.classList.add("rec"); micBtn.querySelector(".mic-l").textContent = "Ich höre zu …"; heard.textContent = ""; status.innerHTML = "";
     rec = listen({

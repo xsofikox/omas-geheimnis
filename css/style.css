@@ -138,9 +138,9 @@ button{font:inherit;cursor:pointer}
 .mic-box{margin-top:4px}
 .mic-row{display:flex;justify-content:center;margin:6px 0}
 .mic{display:flex;align-items:center;gap:10px;background:var(--teal);color:#fff;border:0;border-radius:999px;padding:12px 24px 12px 14px;font-weight:800;font-size:1.05rem;box-shadow:0 4px 0 #1b8676}
-.mic-ico{width:30px;height:30px;border-radius:50%;background:#fff;position:relative}
-.mic-ico::before{content:"";position:absolute;left:11px;top:6px;width:8px;height:12px;border-radius:5px;background:var(--teal)}
-.mic-ico::after{content:"";position:absolute;left:8px;top:12px;width:14px;height:9px;border:2px solid var(--teal);border-top:0;border-radius:0 0 8px 8px}
+.mic-ico{width:32px;height:32px;border-radius:50%;background:#fff;color:var(--teal);display:grid;place-items:center}
+.mic-ico svg{width:20px;height:20px}
+.mic.rec .mic-ico{color:var(--bad)}
 .mic.rec{background:var(--bad);box-shadow:0 4px 0 #a8302a;animation:recpulse 1.2s infinite}
 @keyframes recpulse{50%{box-shadow:0 4px 0 #a8302a,0 0 0 10px rgba(224,72,62,.2)}}
 .mic:disabled{opacity:.5;animation:none}
