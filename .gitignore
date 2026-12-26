@@ -1,0 +1,9 @@
+.venv/
+tools/voices/
+tools/samples/
+tools/_tmp.wav
+.DS_Store
+tools/_*.html
+# PNG-оригиналы картинок: в репозиторий идут только сжатые .webp (tools/convert_images.sh)
+img/**/*.png
+tools/lines.json

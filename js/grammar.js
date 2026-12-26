@@ -1,0 +1,141 @@
+/* Грамматика: полные карточки (G) и короткие «Kurz wiederholen» (REVIEW).
+   Объяснения — на русском (так задумано). */
+export const G = {
+  verb:{t:"Präsens и глагол на 2-м месте", b:`
+    <p>В обычном предложении спрягаемый глагол <b>всегда стоит на 2-м месте</b>. На 1-м может быть что угодно: подлежащее, время, «dann», «heute».</p>
+    <div class="ex">Ich <b>wohne</b> in Neukölln. · Dann <b>gehe</b> ich zur Post. · Heute <b>kaufe</b> ich Brot.</div>
+    <p>В вопросе без вопросительного слова глагол стоит <b>на 1-м месте</b>: <b>Kommen</b> Sie aus Berlin? <b>Kann</b> ich mit Karte zahlen?</p>
+    <table><tr><th></th><th>wohnen</th><th>haben</th><th>sein</th><th>nehmen</th></tr>
+    <tr><td>ich</td><td>wohn<b>e</b></td><td>habe</td><td>bin</td><td>nehme</td></tr>
+    <tr><td>du</td><td>wohn<b>st</b></td><td>hast</td><td>bist</td><td>nimmst</td></tr>
+    <tr><td>er/sie/es</td><td>wohn<b>t</b></td><td>hat</td><td>ist</td><td>nimmt</td></tr>
+    <tr><td>wir</td><td>wohn<b>en</b></td><td>haben</td><td>sind</td><td>nehmen</td></tr>
+    <tr><td>ihr</td><td>wohn<b>t</b></td><td>habt</td><td>seid</td><td>nehmt</td></tr>
+    <tr><td>sie / Sie</td><td>wohn<b>en</b></td><td>haben</td><td>sind</td><td>nehmen</td></tr></table>
+    <p class="warn">Частая ошибка: оставить инфинитив («ich wohnen»). У ich почти всегда окончание <b>-e</b>.</p>`},
+  sie:{t:"du или Sie", b:`
+    <p><b>Sie</b> (с большой буквы) говорят незнакомым взрослым, в магазине, на почте, в ведомствах и пожилым соседям. Глагол стоит в форме на <b>-en</b>: <i>Wie heißen Sie? Kommen Sie mit?</i></p>
+    <p><b>du</b> говорят друзьям, детям, часто коллегам, а в Берлине и в кафе, барах и среди молодёжи. Глагол оканчивается на <b>-st</b>: <i>Wie heißt du? Kommst du mit?</i></p>
+    <table><tr><th></th><th>формально</th><th>неформально</th></tr>
+    <tr><td>Привет</td><td>Guten Tag / Guten Morgen</td><td>Hallo / Hi / Hey</td></tr>
+    <tr><td>Пока</td><td>Auf Wiedersehen · Einen schönen Tag noch!</td><td>Tschüss · Bis bald · Ciao</td></tr></table>
+    <p>Правило на всякий случай: начинай с Sie. Если тебе предложат «du», переходи на него.</p>`},
+  akk:{t:"Артикли в Akkusativ", b:`
+    <p>Akkusativ отвечает на вопрос <b>кого? что?</b> Он нужен после <i>ich habe, ich nehme, ich möchte, ich hätte gern, ich brauche, es gibt</i> и после предлога <i>für</i>.</p>
+    <table><tr><th></th><th><span class="art der">m</span></th><th><span class="art die">f</span></th><th><span class="art das">n</span></th><th><span class="art pl">Pl</span></th></tr>
+    <tr><td>Nominativ</td><td>der / ein</td><td>die / eine</td><td>das / ein</td><td>die / –</td></tr>
+    <tr><td>Akkusativ</td><td><b>den / einen</b></td><td>die / eine</td><td>das / ein</td><td>die / –</td></tr></table>
+    <p><b>Меняется только мужской род!</b> Вот и весь секрет.</p>
+    <div class="ex">Ich nehme <b>einen</b> Kaffee (der). · Ich hätte gern <b>eine</b> Brezel (die). · Ich möchte <b>ein</b> Brötchen (das).</div>
+    <p>Так же меняются притяжательные: mein → <b>meinen</b> Ausweis, kein → <b>keinen</b> Tisch.</p>`},
+  moechte:{t:"möchte / hätte gern: вежливо заказать", b:`
+    <p><b>Ich möchte …</b> (я хотел(а) бы) и <b>Ich hätte gern …</b> (мне бы …) — две главные фразы для магазина и кафе. После них идёт Akkusativ.</p>
+    <div class="ex">Ich hätte gern einen Cappuccino. · Ich möchte ein Stück Kuchen.</div>
+    <p>Если есть второй глагол, он уходит <b>в самый конец</b> в инфинитиве:</p>
+    <div class="ex">Ich möchte ein Paket <b>abholen</b>. · Ich möchte mit Karte <b>zahlen</b>.</div>
+    <table><tr><td>ich möchte</td><td>wir möchten</td></tr><tr><td>du möchtest</td><td>ihr möchtet</td></tr><tr><td>er/sie möchte</td><td>sie/Sie möchten</td></tr></table>
+    <p class="warn">«Ich will …» грамматически правильно, но звучит как требование. В магазине лучше говорить «möchte».</p>`},
+  modal:{t:"Модальные глаголы: können, müssen, dürfen", b:`
+    <p>Модальный глагол стоит на 2-м месте, а основной глагол уходит <b>в конец в инфинитиве</b> (как скобка).</p>
+    <div class="ex">Ich <b>darf</b> das Paket nicht <b>abholen</b>. · Frau Weber <b>muss</b> selbst <b>kommen</b>.</div>
+    <table><tr><th></th><th>können (мочь, уметь)</th><th>müssen (быть должным)</th><th>dürfen (иметь право)</th><th>wollen (хотеть)</th></tr>
+    <tr><td>ich</td><td>kann</td><td>muss</td><td>darf</td><td>will</td></tr>
+    <tr><td>du</td><td>kannst</td><td>musst</td><td>darfst</td><td>willst</td></tr>
+    <tr><td>er/sie</td><td>kann</td><td>muss</td><td>darf</td><td>will</td></tr>
+    <tr><td>wir/Sie</td><td>können</td><td>müssen</td><td>dürfen</td><td>wollen</td></tr></table>
+    <p>У ich и er/sie форма одинаковая и без окончания: <i>ich kann, sie kann</i>.</p>
+    <p>Вежливая просьба: <b>Können Sie …?</b> → ещё вежливее <b>Könnten Sie …?</b></p>`},
+  praep:{t:"Предлоги и их падеж", b:`
+    <table><tr><th>+ Akkusativ</th><td>für, durch, ohne, gegen, um</td></tr>
+    <tr><th>+ Dativ</th><td>mit, bei, von, zu, aus, nach, seit</td></tr>
+    <tr><th>Wo? → Dativ<br>Wohin? → Akk.</th><td>in, an, auf, über, unter, vor, hinter, neben, zwischen</td></tr></table>
+    <div class="ex">Danke <b>für den</b> Tipp. · Ich komme <b>mit der</b> Nachbarin. · Es liegt <b>bei der</b> Post.</div>
+    <p>Слияния: zu + dem = <b>zum</b>, zu + der = <b>zur</b>, bei + dem = <b>beim</b>, von + dem = <b>vom</b>, in + dem = <b>im</b>, in + das = <b>ins</b>.</p>
+    <div class="ex">Ich gehe <b>zur</b> Post (die Post). · Ich gehe <b>zum</b> Arzt (der Arzt).</div>
+    <p>Местоимения: für <b>sie</b> / für <b>ihn</b> (Akk) — но mit <b>ihr</b> / mit <b>ihm</b> (Dativ).</p>`},
+  seit:{t:"seit, schon seit, erst seit, vor", b:`
+    <p><b>seit</b> + Dativ = действие началось в прошлом и <b>продолжается сейчас</b>. Глагол стоит в <b>Präsens</b>, не в Perfekt!</p>
+    <div class="ex">Ich <b>wohne seit</b> zwei Wochen hier. — Я живу здесь две недели (и живу до сих пор).</div>
+    <table><tr><th>слово</th><th>оттенок</th><th>пример</th></tr>
+    <tr><td><b>seit</b></td><td>нейтрально</td><td>Ich lerne seit einem Jahr Deutsch.</td></tr>
+    <tr><td><b>schon seit</b></td><td>«уже», по ощущению это долго</td><td>Ich wohne schon seit zehn Jahren hier.</td></tr>
+    <tr><td><b>erst seit</b></td><td>«всего лишь», по ощущению это мало</td><td>Ich wohne erst seit zwei Wochen hier.</td></tr></table>
+    <p>После seit нужен Dativ: seit <b>einem</b> Monat, seit <b>einer</b> Woche, seit zwei Jahre<b>n</b> (во множественном числе Dativ добавляет -n).</p>
+    <p><b>vor</b> + Dativ = «… назад», то есть событие уже закончилось. Глагол стоит в прошедшем времени: Sie ist <b>vor</b> einem Monat umgezogen. (Она переехала месяц назад.)</p>
+    <p class="warn">Частые ошибки: «Ich habe seit zwei Wochen hier gewohnt» (с seit нужен Präsens); «seit einen Monat» (нужен Dativ: einem).</p>`},
+  dativ:{t:"Dativ: кому? где?", b:`
+    <table><tr><th></th><th><span class="art der">m</span></th><th><span class="art die">f</span></th><th><span class="art das">n</span></th><th><span class="art pl">Pl</span></th></tr>
+    <tr><td>Dativ</td><td>dem / einem</td><td><b>der</b> / einer</td><td>dem / einem</td><td>den …<b>n</b></td></tr></table>
+    <table><tr><th>ich</th><th>du</th><th>er</th><th>sie</th><th>wir</th><th>ihr</th><th>sie/Sie</th></tr>
+    <tr><td>mir</td><td>dir</td><td>ihm</td><td>ihr</td><td>uns</td><td>euch</td><td>ihnen/Ihnen</td></tr></table>
+    <p>Глаголы, которые хотят Dativ: <b>gefallen, schmecken, helfen, danken, gehören</b>. Как в русском «мне нравится»:</p>
+    <div class="ex">Neukölln gefällt <b>mir</b>. · Die Suppe hat <b>mir</b> geschmeckt.</div>
+    <p>Глаголы «дать/посоветовать/показать» используют оба падежа: <b>кому</b> (Dativ) + <b>что</b> (Akk): <i>Kannst du <b>mir</b> <b>das Rezept</b> geben?</i></p>
+    <p>Ощущения: <b>Mir ist kalt</b> (мне холодно). <span class="warn">«Ich bin kalt» значит «я холодный человек»!</span></p>`},
+  wfrage:{t:"Вопросы с W-словом", b:`
+    <p>W-слово на 1-м месте, глагол на 2-м, дальше подлежащее.</p>
+    <table><tr><td>wer? кто</td><td>was? что</td><td>wo? где</td></tr>
+    <tr><td>woher? откуда</td><td>wohin? куда</td><td>wann? когда</td></tr>
+    <tr><td>wie? как</td><td>warum? почему</td><td>um wie viel Uhr? во сколько</td></tr></table>
+    <div class="ex"><b>Wo arbeitet</b> Mila? · <b>Woher kommen</b> Sie? · <b>Was hast</b> du heute gemacht?</div>
+    <p>Вопрос «да/нет»: глагол на 1-м месте: <b>Arbeitet</b> Mila hier?</p>
+    <p class="warn">«Wo Mila arbeitet» с глаголом в конце возможно только в придаточном: <i>Weißt du, wo Mila arbeitet?</i></p>`},
+  perfekt:{t:"Perfekt: прошедшее в разговоре", b:`
+    <p><b>haben / sein</b> (на 2-м месте) + <b>Partizip II</b> (в конце).</p>
+    <div class="ex">Ich <b>habe</b> Brot <b>gekauft</b>. · Ich <b>bin</b> zur Post <b>gegangen</b>.</div>
+    <p><b>sein</b> берут глаголы <b>движения и смены состояния</b>: gehen, fahren, kommen, ziehen, umziehen, aufstehen, bleiben, sein. Почти все остальные берут <b>haben</b>.</p>
+    <table><tr><th>тип</th><th>пример</th></tr>
+    <tr><td>ge-…-t (правильные)</td><td>machen → gemacht, kaufen → gekauft, arbeiten → gearbeitet</td></tr>
+    <tr><td>ge-…-en (неправильные)</td><td>gehen → gegangen, sprechen → gesprochen, ziehen → gezogen, finden → gefunden</td></tr>
+    <tr><td>отделяемые</td><td>abholen → ab<b>ge</b>holt, umziehen → um<b>ge</b>zogen</td></tr>
+    <tr><td>без ge-</td><td>-ieren: telefonieren → telefoniert; be-/ver-/er-: besuchen → besucht</td></tr></table>`},
+  weil:{t:"weil / dass: глагол уходит в конец", b:`
+    <p>После <b>weil</b> (потому что) и <b>dass</b> (что) спрягаемый глагол уходит <b>в самый конец</b>. Перед ними ставится запятая.</p>
+    <div class="ex">Ich lerne Deutsch, <b>weil</b> ich in Berlin bleiben <b>möchte</b>.<br>Mir gefällt, <b>dass</b> hier alle so nett <b>sind</b>.</div>
+    <p>Сравни с <b>denn</b> (тоже «потому что»): после него обычный порядок слов, глагол на 2-м месте:</p>
+    <div class="ex">…, <b>denn</b> ich <b>möchte</b> in Berlin bleiben.</div>
+    <p class="warn">«weil ich habe …» — самая частая ошибка (носители в разговоре тоже так говорят, но в учебной речи это неверно).</p>`},
+  k2:{t:"Вежливость: Konjunktiv II", b:`
+    <table><tr><th>фраза</th><th>смысл</th></tr>
+    <tr><td>Ich <b>hätte</b> gern …</td><td>мне бы … (заказ)</td></tr>
+    <tr><td><b>Könnten</b> Sie …? / <b>Könnte</b> ich …?</td><td>не могли бы вы…? / можно мне…?</td></tr>
+    <tr><td>Ich <b>würde</b> gern + Infinitiv</td><td>я бы хотел(а) … (zahlen, reservieren)</td></tr>
+    <tr><td>Das <b>wäre</b> nett.</td><td>было бы мило</td></tr></table>
+    <div class="ex">Könnte ich kurz mit der Köchin sprechen? · Ich würde gern zahlen.</div>
+    <p class="warn">Не путай: <b>werde</b> — будущее время («буду»); <b>habe gern</b> — «люблю что-то». Для вежливой просьбы нужны <b>würde</b> и <b>hätte</b>.</p>`},
+  zu:{t:"Infinitiv mit zu", b:`
+    <p>После многих выражений второй глагол стоит с <b>zu</b> в конце:</p>
+    <p><i>Lust haben, Zeit haben, versuchen, vergessen, anfangen, es ist schön/wichtig …</i></p>
+    <div class="ex">Ich habe Lust, mit dir <b>zu backen</b>. · Ich habe vergessen, Brot <b>zu kaufen</b>.</div>
+    <p>У отделяемых глаголов zu встаёт внутрь слова: ab<b>zu</b>holen, an<b>zu</b>rufen.</p>
+    <p class="warn">После модальных глаголов zu не нужен: <i>Ich möchte backen</i> (без zu).</p>`}
+};
+
+export const REVIEW = {
+  verb:{b:`Спрягаемый глагол в предложении всегда стоит <b>на 2-м месте</b>. Если на 1-м месте стоит не подлежащее (например, «heute» или «dann»), подлежащее переходит за глагол.<br>С <b>ich</b> у глагола почти всегда окончание <b>-e</b>.`,
+    ex:[["Ich arbeite in Mitte.","Я работаю в Митте."],["Heute arbeite ich nicht.","Сегодня я не работаю."]]},
+  sie:{b:`<b>Sie</b> (с большой буквы) говорят незнакомым взрослым, продавцам, соседям. <b>du</b> — друзьям и ровесникам; в берлинских кафе тоже часто на «du».`,
+    ex:[["Wie heißen Sie?","Как вас зовут?"],["Wie heißt du?","Как тебя зовут?"]]},
+  seit:{b:`<b>seit</b> + Dativ: действие началось в прошлом и <b>продолжается сейчас</b>, поэтому глагол стоит в <b>Präsens</b>.<br><b>erst seit</b> = «всего лишь» (недолго), <b>schon seit</b> = «уже» (долго).`,
+    ex:[["Ich lerne erst seit einem Monat Deutsch.","Я учу немецкий всего месяц."],["Er arbeitet schon seit zehn Jahren hier.","Он работает здесь уже десять лет."]]},
+  praep:{b:`Некоторые предлоги всегда требуют определённого падежа:<br><b>für</b> + Akkusativ (für ihn, für sie); <b>mit, bei, zu, von</b> + Dativ.<br>Слияния: zu + dem = <b>zum</b>, zu + der = <b>zur</b>.`,
+    ex:[["Ich gehe zum Arzt. (der Arzt)","Я иду к врачу."],["Das Geschenk ist für ihn.","Подарок для него."]]},
+  akk:{b:`<b>Akkusativ</b> отвечает на вопрос «кого? что?». Он нужен после <i>haben, nehmen, brauchen, möchten, hätte gern</i>.<br>Меняется <b>только мужской род</b>: der → den, ein → einen. Женский и средний остаются как есть.`,
+    ex:[["Ich habe einen Hund. (der Hund)","У меня есть собака."],["Ich nehme eine Cola und ein Wasser.","Я возьму колу и воду."]]},
+  modal:{b:`Модальные глаголы (<b>können</b> — мочь, <b>müssen</b> — быть должным, <b>dürfen</b> — иметь право) стоят на 2-м месте, а основной глагол уходит <b>в конец в инфинитиве</b>.<br>В вопросе модальный глагол идёт первым.`,
+    ex:[["Ich kann gut kochen.","Я хорошо умею готовить."],["Kannst du mir helfen?","Можешь мне помочь?"]]},
+  moechte:{b:`<b>Ich möchte …</b> = «я хотел(а) бы». Вежливо и подходит везде. Если есть второй глагол, он уходит <b>в конец</b>.`,
+    ex:[["Ich möchte einen Tee.","Я бы хотела чай."],["Ich möchte heute Abend kochen.","Я хочу сегодня вечером готовить."]]},
+  dativ:{b:`<b>Dativ</b> отвечает на вопросы «кому?» и «где?». Артикли: der/das → <b>dem</b>, die → <b>der</b>. Местоимения: ich → <b>mir</b>, du → <b>dir</b>.<br>Глаголы <i>gefallen, schmecken, helfen</i> работают как русское «мне нравится».`,
+    ex:[["Ich sitze in der Küche.","Я сижу на кухне."],["Das Buch gefällt mir.","Мне нравится эта книга."]]},
+  wfrage:{b:`В вопросе с W-словом (wo, was, wann, wie …) глагол стоит <b>сразу после него</b>. В вопросе «да/нет» глагол идёт <b>первым</b>.`,
+    ex:[["Wo wohnst du?","Где ты живёшь?"],["Hast du heute Zeit?","У тебя сегодня есть время?"]]},
+  perfekt:{b:`Perfekt — разговорное прошедшее время: <b>haben</b> или <b>sein</b> на 2-м месте + <b>Partizip II</b> в конце.<br><b>sein</b> берут глаголы движения (gehen, fahren, kommen, ziehen), остальные — <b>haben</b>.`,
+    ex:[["Ich habe Pizza gegessen.","Я съела пиццу."],["Wir sind nach Hamburg gefahren.","Мы поехали в Гамбург."]]},
+  weil:{b:`После <b>weil</b> (потому что) и <b>dass</b> (что) глагол уходит <b>в самый конец</b>. Перед ними ставится запятая.`,
+    ex:[["Ich bleibe zu Hause, weil ich krank bin.","Я останусь дома, потому что болею."],["Ich glaube, dass er Recht hat.","Я думаю, что он прав."]]},
+  k2:{b:`Вежливые формы для кафе и ресторана:<br><b>Ich hätte gern …</b> (мне бы …), <b>Könnten Sie …?</b> (не могли бы вы…?), <b>Ich würde gern …</b> + глагол в конце (я бы хотела…).`,
+    ex:[["Könnten Sie das Fenster öffnen?","Не могли бы вы открыть окно?"],["Ich würde gern bestellen.","Я бы хотела сделать заказ."]]},
+  zu:{b:`После <i>Lust haben, Zeit haben, vergessen</i> второй глагол стоит в конце с <b>zu</b>: zu + инфинитив. Перед этой частью ставится запятая.`,
+    ex:[["Ich habe keine Zeit, Sport zu machen.","У меня нет времени заниматься спортом."],["Ich habe vergessen, Milch zu kaufen.","Я забыла купить молоко."]]}
+};

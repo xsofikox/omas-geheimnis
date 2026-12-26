@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omas Geheimnis</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="app">
+
+  <section class="screen on" id="sTitle">
+    <div class="title-card" id="titleBg">
+      <div class="title-inner">
+        <div class="kicker">Ein Berliner Krimi · Teil 2 · Deutsch A1–A2</div>
+        <h1>Omas Geheimnis</h1>
+        <p class="tag">Ein altes Rezeptbuch, zwei Theaterkarten von 1961 und ein Zettel: „Ich warte auf dich. – K.“</p>
+        <div class="title-btns">
+          <button class="act big" id="playBtn">Spiel starten</button>
+          <button class="act sec big" id="chapBtn">Kapitel</button>
+        </div>
+        <p class="hint">Mit Ton spielen · Mikrofon erlauben (Chrome)</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="screen" id="sHome">
+    <div class="top">
+      <div class="ttl">Kapitel<small>Omas Geheimnis</small></div>
+      <div class="tbtns"><button class="tb" data-open="clues">Notizbuch</button><button class="tb" data-open="gram">Grammatik</button></div>
+    </div>
+    <div class="chlist" id="chList"></div>
+  </section>
+
+  <section class="screen" id="sGame">
+    <div class="top">
+      <div class="ttl" id="chTtl"></div>
+      <div class="tbtns">
+        <button class="tb" id="toHome">Kapitel</button>
+        <button class="tb" data-open="clues">Notizbuch</button>
+        <button class="tb" data-open="gram">Grammatik</button>
+        <button class="tb" id="ttsBtn" title="Автоозвучка">Ton</button>
+      </div>
+    </div>
+    <div class="prog"><span id="prog"></span></div>
+    <div class="scene" id="scene">
+      <div id="bg" class="bg"></div>
+      <div id="chars"></div>
+      <div id="spots"></div>
+    </div>
+    <div class="panel" id="panel"></div>
+  </section>
+
+  <section class="screen" id="sEnd"><div class="end" id="endBox"></div></section>
+</div>
+
+<div class="modal" id="modal" hidden>
+  <div class="sheet" role="dialog" aria-modal="true">
+    <div class="sheet-head">
+      <div class="tabs">
+        <button class="tab" data-tab="clues">Hinweise</button>
+        <button class="tab" data-tab="words">Wörter</button>
+        <button class="tab" data-tab="phrases">Sätze</button>
+        <button class="tab" data-tab="gram">Grammatik</button>
+      </div>
+      <button class="act sec" id="mClose">Schließen</button>
+    </div>
+    <div class="mbody" id="mBody"></div>
+  </div>
+</div>
+
+<script type="module" src="js/game.js"></script>
+</body>
+</html>
