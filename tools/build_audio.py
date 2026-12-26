@@ -21,6 +21,7 @@ CAST = {
     "brenner": ("karlsson-low", None, 1.05, 0),
     "dieter":  ("thorsten_emotional-medium", 0, 1.0, 0),
     "guide":   ("thorsten_emotional-medium", 4, 1.1, -1),
+    "wolf":    ("pavoque-low", None, 1.0, 1),
 }
 
 

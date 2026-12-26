@@ -2,6 +2,7 @@ import k1 from "./ch1.js";
 import k2 from "./ch2.js";
 import k3 from "./ch3.js";
 import k4 from "./ch4.js";
+import k5 from "./ch5.js";
 
 /* Главы. Без steps — ещё не написаны (показываются как «скоро»). */
 export const CHAPTERS = [
@@ -9,7 +10,7 @@ export const CHAPTERS = [
   k2,
   k3,
   k4,
-  { id: "k5", title: "Im Theater am Kanal", place: "Theater", topic: "Kasse, Garderobe, Vergangenheit erzählen" },
+  k5,
   { id: "k6", title: "Im Museum", place: "Museum", topic: "Hörverstehen, Zeitangaben" },
   { id: "k7", title: "Ein Anruf und ein Besuch", place: "Seniorenresidenz", topic: "Telefonieren, weil/dass" },
   { id: "k8", title: "Die Premiere", place: "Theater", topic: "Wünsche, Konjunktiv II" }

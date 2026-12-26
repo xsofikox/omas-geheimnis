@@ -10,7 +10,8 @@ export const CHARS = {
   schulz:  { name: "Frau Schulz", color: "#a85d9e", formal: true,  hair: "#cfcfd6", skin: "#f0d2b8" },
   brenner: { name: "Herr Brenner",color: "#c48a1b", formal: true,  hair: "#3a2a20", skin: "#c99167" },
   dieter:  { name: "Dieter",      color: "#5c8a3a", formal: false, hair: "#9a6b3a", skin: "#efc39d" },
-  guide:   { name: "Audioguide",  color: "#555c6b" }
+  guide:   { name: "Audioguide",  color: "#555c6b", voiceOnly: true },
+  wolf:    { name: "Herr Wolf (Kasse)", color: "#8a6d3b", formal: true, voiceOnly: true }
 };
 
 export const REACT = {
@@ -89,7 +90,21 @@ export const SCENES = {
       { id: "maske",       x: 96,   y: 67,  art: "die", word: "Maske",        ru: "маска", pl: "die Masken" }
     ]
   },
-  theater:  { title: "Theater am Kanal", ph: ["#4a1a22", "#9c3b3b"], spots: [] },
+  theater: {
+    title: "Theater am Kanal", ph: ["#4a1a22", "#9c3b3b"],
+    spots: [
+      { id: "garderobe",   x: 18,   y: 64,  art: "die", word: "Garderobe",     ru: "гардероб", pl: "die Garderoben" },
+      { id: "mantel",      x: 15,   y: 47,  art: "der", word: "Mantel",        ru: "пальто", pl: "die Mäntel" },
+      { id: "vorhang",     x: 16,   y: 21,  art: "der", word: "Vorhang",       ru: "занавес, штора", pl: "die Vorhänge" },
+      { id: "saeule",      x: 31,   y: 31,  art: "die", word: "Säule",         ru: "колонна", pl: "die Säulen" },
+      { id: "kronleuchter",x: 58.5, y: 12,  art: "der", word: "Kronleuchter",  ru: "люстра", pl: "die Kronleuchter" },
+      { id: "blumen",      x: 48,   y: 40,  art: "der", word: "Blumenstrauß",  ru: "букет цветов", pl: "die Blumensträuße" },
+      { id: "tuer",        x: 55.4, y: 39,  art: "die", word: "Tür",           ru: "дверь", pl: "die Türen" },
+      { id: "treppe",      x: 61,   y: 55,  art: "die", word: "Treppe",        ru: "лестница", pl: "die Treppen" },
+      { id: "kasse",       x: 90,   y: 41,  art: "die", word: "Theaterkasse",  ru: "театральная касса", pl: "die Theaterkassen" },
+      { id: "pflanze",     x: 3.5,  y: 70,  art: "die", word: "Pflanze",       ru: "растение", pl: "die Pflanzen" }
+    ]
+  },
   museum:   { title: "Museum", ph: ["#e9e9ef", "#b7bccb"], spots: [] },
   heim:     { title: "Seniorenresidenz", ph: ["#e6f4e2", "#a9cf9e"], spots: [] }
 };

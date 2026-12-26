@@ -103,6 +103,19 @@ export const G = {
     <tr><td>gut, viel, gern</td><td><b>besser, mehr, lieber</b></td></tr></table>
     <p class="warn">Не «mehr billig»: в немецком сравнение образуют окончанием, а не словом «больше».</p>
     <p><b>zu</b> + прилагательное = «слишком»: Das ist mir <b>zu teuer</b>.</p>`},
+  uhrzeit:{t:"Время: halb, Viertel", b:`
+    <p>Официально говорят по 24 часам: 19:30 = <b>neunzehn Uhr dreißig</b>. В разговоре используют 12 часов и слова <b>halb</b> и <b>Viertel</b>:</p>
+    <table><tr><th>время</th><th>в разговоре</th></tr>
+    <tr><td>7:30 / 19:30</td><td><b>halb acht</b> (половина пути к восьми!)</td></tr>
+    <tr><td>7:15</td><td><b>Viertel nach</b> sieben</td></tr>
+    <tr><td>7:45</td><td><b>Viertel vor</b> acht</td></tr>
+    <tr><td>7:10 / 7:50</td><td>zehn <b>nach</b> sieben / zehn <b>vor</b> acht</td></tr></table>
+    <p class="warn">Главная ловушка: <b>halb acht</b> — это 7:30, а не 8:30. Считается половина <i>до</i> следующего часа, как в русском «половина восьмого».</p>
+    <p>Предлоги: <b>um</b> halb acht (в 7:30), <b>am</b> Samstag, <b>am</b> zwölften August, <b>im</b> August.</p>`},
+  indirekt:{t:"Косвенный вопрос: Wissen Sie, wo …?", b:`
+    <p>Вежливый вопрос часто начинается с <b>Wissen Sie, …? / Können Sie mir sagen, …?</b> После этого W-слово открывает придаточное, и глагол уходит <b>в конец</b>.</p>
+    <div class="ex">Wo <b>wohnt</b> Karl? → Wissen Sie, wo Karl <b>wohnt</b>?<br>Wann <b>beginnt</b> der Film? → Können Sie mir sagen, wann der Film <b>beginnt</b>?</div>
+    <p>Вопрос «да/нет» становится придаточным с <b>ob</b> («ли»): <i>Wissen Sie, <b>ob</b> Frau Schulz heute <b>arbeitet</b>?</i></p>`},
   dativ:{t:"Dativ: кому? где?", b:`
     <table><tr><th></th><th><span class="art der">m</span></th><th><span class="art die">f</span></th><th><span class="art das">n</span></th><th><span class="art pl">Pl</span></th></tr>
     <tr><td>Dativ</td><td>dem / einem</td><td><b>der</b> / einer</td><td>dem / einem</td><td>den …<b>n</b></td></tr></table>
@@ -168,6 +181,10 @@ export const REVIEW = {
     ex:[["Das Konzert hat mir sehr gefallen.","Концерт мне очень понравился."],["Wie fandest du das Buch? – Ich fand es lustig.","Как тебе книга? — По-моему, смешная."]]},
   komp:{b:`Сравнительная степень образуется окончанием <b>-er</b>: billig → billig<b>er</b>, klein → klein<b>er</b>. У коротких слов часто появляется умлаут: alt → <b>ä</b>lter, groß → gr<b>ö</b>ßer.<br>Исключения: gut → <b>besser</b>, viel → <b>mehr</b>, gern → <b>lieber</b>. Сравнение — через <b>als</b>.`,
     ex:[["Der Koffer ist älter als die Lampe.","Чемодан старше лампы."],["Tee trinke ich lieber als Kaffee.","Чай я пью охотнее, чем кофе."]]},
+  uhrzeit:{b:`<b>halb</b> + следующий час: halb acht = <b>7:30</b> (как «половина восьмого»).<br><b>Viertel nach</b> sieben = 7:15, <b>Viertel vor</b> acht = 7:45. Перед временем — <b>um</b>.`,
+    ex:[["Der Film beginnt um halb neun.","Фильм начинается в 8:30."],["Wir treffen uns um Viertel nach sieben.","Встречаемся в 7:15."]]},
+  indirekt:{b:`После <b>Wissen Sie, … / Können Sie mir sagen, …</b> идёт придаточное, и глагол уходит <b>в конец</b>.<br>Wo ist der Bahnhof? → Wissen Sie, wo der Bahnhof <b>ist</b>?`,
+    ex:[["Wissen Sie, wann der Bus kommt?","Вы не знаете, когда придёт автобус?"],["Können Sie mir sagen, wo die Toilette ist?","Не подскажете, где туалет?"]]},
   akk:{b:`<b>Akkusativ</b> отвечает на вопрос «кого? что?». Он нужен после <i>haben, nehmen, brauchen, möchten, hätte gern</i>.<br>Меняется <b>только мужской род</b>: der → den, ein → einen. Женский и средний остаются как есть.`,
     ex:[["Ich habe einen Hund. (der Hund)","У меня есть собака."],["Ich nehme eine Cola und ein Wasser.","Я возьму колу и воду."]]},
   modal:{b:`Модальные глаголы (<b>können</b> — мочь, <b>müssen</b> — быть должным, <b>dürfen</b> — иметь право) стоят на 2-м месте, а основной глагол уходит <b>в конец в инфинитиве</b>.<br>В вопросе модальный глагол идёт первым.`,

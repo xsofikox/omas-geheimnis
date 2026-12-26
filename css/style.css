@@ -262,3 +262,12 @@ button{font:inherit;cursor:pointer}
 .nt-print{font:800 .72rem var(--round);letter-spacing:.12em;color:#8a6a48;border-bottom:1px solid #c9b48c;padding-bottom:6px;margin-bottom:8px;text-align:center}
 .nt-hand{font-family:"Bradley Hand","Segoe Script","Comic Sans MS",cursive;font-size:1.25rem;line-height:28px;color:#3c3a44}
 .nt-sign{display:block;text-align:right}
+/* схема зала */
+.doc-seats .doc-b{background:#2a1418;color:#f6e7c4;padding:14px 18px;border-radius:10px;box-shadow:0 10px 24px rgba(0,0,0,.4)}
+.doc.doc-seats{transform:none}
+.sp-stage{text-align:center;background:#9c3b3b;border-radius:40px 40px 6px 6px;padding:4px;font-weight:900;letter-spacing:.3em;font-size:.8rem;margin-bottom:12px}
+.sp-row{display:flex;align-items:center;gap:5px;margin:5px 0}
+.sp-r{width:62px;font-size:.8rem;font-weight:800;color:#ffcf73}
+.sp-seat{width:28px;height:26px;border-radius:7px 7px 4px 4px;display:inline-grid;place-items:center;font-size:.72rem;font-weight:800}
+.sp-seat.f{background:#25a26b;color:#fff}.sp-seat.x{background:#5a4448;color:#a88}
+.sp-legend{margin-top:10px;font-size:.78rem;display:flex;gap:8px;align-items:center}.sp-legend .sp-seat{width:16px;height:14px}

@@ -80,7 +80,7 @@ function charSvg(who, emo) {
   const c = CHARS[who];
   const mouth = { happy: "M-14,8 Q0,22 14,8", sad: "M-12,16 Q0,6 12,16", surprised: "", thinking: "M-10,12 L10,10", neutral: "M-12,10 Q0,16 12,10" }[emo] || "M-12,10 Q0,16 12,10";
   const m = emo === "surprised" ? `<ellipse cx="0" cy="12" rx="6" ry="8" fill="#7a2e2e"/>` : `<path d="${mouth}" stroke="#7a2e2e" stroke-width="3.5" fill="none" stroke-linecap="round"/>`;
-  const brow = emo === "sad" ? "M-24,-22 l14,4 M24,-22 l-14,4" : emo === "surprised" ? "M-24,-28 q7,-5 14,0 M10,-28 q7,-5 14,0" : emo === "thinking" ? "M-24,-22 l14,-2 M10,-26 l14,2" : "M-24,-22 q7,-4 14,0 M10,-22 q7,-4 14,0";
+  const brow = emo === "sad" ? "M-24,-17 l14,-6 M24,-17 l-14,-6" : emo === "surprised" ? "M-24,-28 q7,-5 14,0 M10,-28 q7,-5 14,0" : emo === "thinking" ? "M-24,-22 l14,-2 M10,-26 l14,2" : "M-24,-22 q7,-4 14,0 M10,-22 q7,-4 14,0";
   return `<svg viewBox="-100 -120 200 340" class="char-svg"><g>
     <path d="M-80,220 L-74,120 Q-66,80 -30,74 L30,74 Q66,80 74,120 L80,220Z" fill="${c.color}"/>
     <rect x="-13" y="44" width="26" height="34" fill="${c.skin}"/>
@@ -94,7 +94,7 @@ function charSvg(who, emo) {
 }
 function renderChars(speaking) {
   const box = $("#chars"); box.innerHTML = "";
-  Object.entries(run.cast).forEach(([who, st], i) => {
+  Object.entries(run.cast).filter(([who]) => !CHARS[who].voiceOnly).forEach(([who, st], i) => {
     const d = h("div", `char pos-${st.pos || (i ? "left" : "right")}${speaking && speaking !== who ? " dim" : ""}`);
     d.dataset.who = who;
     const img = new Image(); img.alt = CHARS[who].name; img.className = "char-img";
@@ -202,8 +202,8 @@ function renderStep() {
     if (S.tts) speak(st.de, "narr");
   }
   else if (st.t === "say") {
-    if (!run.cast[st.who]) run.cast[st.who] = { emo: st.emo || "neutral" };
-    if (st.emo) run.cast[st.who].emo = st.emo;
+    if (!run.cast[st.who] && !CHARS[st.who].voiceOnly) run.cast[st.who] = { emo: st.emo || "neutral" };
+    if (st.emo && run.cast[st.who]) run.cast[st.who].emo = st.emo;
     run.speaker = st.who; renderChars(st.who);
     run.last = { who: st.who, de: st.de, ru: st.ru };
     const c = CHARS[st.who];
