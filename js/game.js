@@ -97,6 +97,7 @@ function renderChars(speaking) {
   Object.entries(run.cast).filter(([who]) => !CHARS[who].voiceOnly).forEach(([who, st], i) => {
     const d = h("div", `char pos-${st.pos || (i ? "left" : "right")}${speaking && speaking !== who ? " dim" : ""}`);
     d.dataset.who = who;
+    if (CHARS[who].scale) d.style.height = (76 * CHARS[who].scale) + "%";
     const img = new Image(); img.alt = CHARS[who].name; img.className = "char-img";
     loadImg(img, `img/char/${who}_${st.emo || "neutral"}`, () => { d.innerHTML = charSvg(who, st.emo); });
     d.append(img); box.append(d); charObserver.observe(d);

@@ -5,7 +5,7 @@ export const CHARS = {
   du:      { name: "Du",          color: "#7a5cff" },
   narr:    { name: "",            color: "#6b5a48" },
   mila:    { name: "Mila",        color: "#e0674a", formal: false, hair: "#d9a441", skin: "#f3cfae" },
-  karl:    { name: "Karl",        color: "#4f7cac", formal: true,  hair: "#e6e6e6", skin: "#ebc6a4" },
+  karl:    { name: "Karl",        color: "#4f7cac", formal: true,  hair: "#e6e6e6", skin: "#ebc6a4", scale: .84 }, // портрет крупнее остальных
   becker:  { name: "Frau Becker", color: "#2f9e8f", formal: true,  hair: "#5a3b2a", skin: "#d9a77c" },
   schulz:  { name: "Frau Schulz", color: "#a85d9e", formal: true,  hair: "#cfcfd6", skin: "#f0d2b8" },
   brenner: { name: "Herr Brenner",color: "#c48a1b", formal: true,  hair: "#3a2a20", skin: "#c99167" },
